@@ -1,0 +1,42 @@
+# Main table pieces
+
+Drop the art for the main table here, one piece per file. Everything in
+`assets/` is packed into the web build automatically.
+
+## Format
+
+- **PNG with a transparent background**, one piece per file.
+- The table is drawn on a **720 x 1280** canvas (portrait). Pieces drawn at
+  that scale need no resizing; 2x (1440 x 2560 scale) also works and looks
+  sharper on phones.
+- Crop each piece tightly to its edges. For anything that rotates (flippers,
+  spinner), draw it pointing right, lying flat.
+- Art must be your own or licensed for commercial use. YouTube rejects games
+  that use other companies' characters or artwork.
+
+## File names
+
+Use these names so the pieces can be wired in without guessing. Anything not
+listed is fine too: name it for what it is, lowercase with underscores.
+
+| File | What it is |
+|---|---|
+| `playfield.png` | The full table surface, 720 x 1280, without the moving parts |
+| `backdrop.png` | What shows behind and around the table |
+| `ball.png` | The ball (drawn at 28 x 28 on the 720-wide canvas) |
+| `flipper_left.png` | Left flipper, lying flat, pivot on the left end |
+| `flipper_right.png` | Right flipper, lying flat, pivot on the right end |
+| `bumper_1.png` ... | Each bumper, idle state |
+| `bumper_1_hit.png` ... | Optional: the same bumper when hit |
+| `sling_left.png`, `sling_right.png` | Slingshots above the flippers |
+| `target_up.png`, `target_down.png` | A drop target, standing and knocked down |
+| `spinner.png` | The spinner bar |
+| `hole.png`, `hole_lit.png` | The centre hole, closed and open |
+| `plunger.png` | The launch plunger |
+| `light_off.png`, `light_on.png` | A lane or indicator light |
+
+## Layout
+
+If the pieces come from a full table design, also add the complete picture as
+`reference.png`. It is used only to position the pieces and is not shipped as
+game art unless it is also the playfield.
